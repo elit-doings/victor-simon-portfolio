@@ -1,0 +1,218 @@
+
+/* =================================
+   VICTOR SIMON - PORTFOLIO WEBSITE
+   Premium Dark Engineering Design
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #101625;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #253047;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #55b8ff;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #55b8ff;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 90px 10%;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #55b8ff;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #b9c4d5;
+    max-width: 800px;
+    margin-bottom: 18px;
+}
+
+/* HOME SECTION */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 80% 30%, #142c4d, transparent 40%),
+        #080b14;
+}
+
+#home h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 15px 0;
+}
+
+#home h2 {
+    color: #55b8ff;
+    font-size: 25px;
+}
+
+#home a {
+    display: inline-block;
+    margin: 20px 12px 0 0;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    background: #1678c8;
+    color: white;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #55b8ff;
+    color: #080b14;
+}
+
+/* SKILLS */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background: #151f32;
+    border: 1px solid #263c5b;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+/* PROJECTS */
+
+article {
+    background: #101827;
+    border: 1px solid #253047;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+article:hover {
+    border-color: #55b8ff;
+    transform: translateY(-4px);
+}
+
+article h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+article a {
+    display: inline-block;
+    color: #55b8ff;
+    margin: 12px 15px 0 0;
+    text-decoration: none;
+}
+
+/* EXPERIENCE */
+
+#experience h3 {
+    color: #ffffff;
+    margin-top: 25px;
+}
+
+/* CONTACT */
+
+#contact {
+    background: #101625;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #05070d;
+    color: #8795aa;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul a {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    #home {
+        min-height: 75vh;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+}
