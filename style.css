@@ -412,3 +412,20 @@ footer {
     line-height: 1.7;
     margin-top: 12px;
 }
+
+.project-button {
+    display: inline-block;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 10px 8px 10px 0;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.project-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
